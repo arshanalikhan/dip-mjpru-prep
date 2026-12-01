@@ -200,8 +200,8 @@ function markNav(page) {
   $("moreBtn").classList.toggle("on", moreOn);
 }
 
-/* ---------- end-sem countdown (date is tentative; change EXAM_DATE when the date sheet is out) ---------- */
-const EXAM_DATE = "2026-12-15";
+/* ---------- end-sem countdown ---------- */
+const EXAM_DATE = "2027-01-12";
 function daysToExam() {
   const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kolkata" }).format(new Date());   // YYYY-MM-DD in IST
   const utc = s => { const [y, m, d] = s.split("-").map(Number); return Date.UTC(y, m - 1, d); };
